@@ -1,0 +1,209 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "source": {
+        "type": "string"
+      },
+      "query": {
+        "type": "string"
+      },
+      "countryCode": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "vatNumber": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "isValid": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "companyNumber": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "matchMethod": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "candidates": {
+        "type": [
+          "array",
+          "null"
+        ]
+      },
+      "companyName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "companyStatus": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "companyType": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "incorporatedOn": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "registeredAddress": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "sicCodesJoined": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "accountsOverdue": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "confirmationOverdue": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "activeOfficersCount": {
+        "type": [
+          "integer",
+          "null"
+        ]
+      },
+      "activeOfficersNames": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "profileUrl": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "error": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "requestDate": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "sicCodes": {
+        "type": [
+          "array",
+          "null"
+        ]
+      },
+      "activeOfficers": {
+        "type": [
+          "array",
+          "null"
+        ]
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Company & VAT Overview",
+      "transformation": {
+        "fields": [
+          "source",
+          "query",
+          "companyName",
+          "isValid",
+          "companyNumber",
+          "companyStatus",
+          "registeredAddress",
+          "accountsOverdue",
+          "activeOfficersNames",
+          "profileUrl",
+          "error"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "source": {
+            "label": "Source",
+            "format": "text"
+          },
+          "query": {
+            "label": "Query",
+            "format": "text"
+          },
+          "companyName": {
+            "label": "Company Name",
+            "format": "text"
+          },
+          "isValid": {
+            "label": "VAT Valid",
+            "format": "boolean"
+          },
+          "companyNumber": {
+            "label": "UK Number",
+            "format": "text"
+          },
+          "companyStatus": {
+            "label": "Status",
+            "format": "text"
+          },
+          "registeredAddress": {
+            "label": "Registered Address",
+            "format": "text"
+          },
+          "accountsOverdue": {
+            "label": "Accounts Overdue",
+            "format": "boolean"
+          },
+          "activeOfficersNames": {
+            "label": "Active Officers",
+            "format": "text"
+          },
+          "profileUrl": {
+            "label": "Profile",
+            "format": "link"
+          },
+          "error": {
+            "label": "Error",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

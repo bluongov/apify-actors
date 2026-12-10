@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "NY & IL Contractor and Business License Records",
+  "description": "Normalized active contractor and business license rows from official NY and IL open-data registries.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "License Records",
+      "description": "Dataset containing one normalized row per business or contractor license.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

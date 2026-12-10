@@ -1,0 +1,39 @@
+{
+  "title": "SaaS Pricing & Packaging Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Company Domains or Pricing URLs",
+      "type": "array",
+      "description": "Company domains (e.g. linear.app, supabase.com) or direct pricing page URLs (e.g. https://example.com/plans). Domains where no plans or prices can be extracted are not charged.",
+      "editor": "stringList",
+      "prefill": [
+        "linear.app",
+        "supabase.com"
+      ]
+    },
+    "includeEvidenceSnippet": {
+      "title": "Include Pricing Page Text Snippet",
+      "type": "boolean",
+      "description": "Include a clean text excerpt (up to 1,200 chars) from the pricing page for downstream AI/LLM workflows.",
+      "default": false
+    },
+    "concurrency": {
+      "title": "Concurrency",
+      "type": "integer",
+      "description": "Maximum parallel domain lookups.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutSeconds": {
+      "title": "Request Timeout (Seconds)",
+      "type": "integer",
+      "description": "HTTP timeout per page fetch.",
+      "default": 15,
+      "minimum": 5,
+      "maximum": 60
+    }
+  }
+}

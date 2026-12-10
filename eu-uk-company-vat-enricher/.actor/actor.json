@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-uk-company-vat-enricher",
+  "title": "EU VAT (VIES) & UK Companies House Bulk Enricher",
+  "description": "Validate EU VAT numbers via the official European Commission VIES API and enrich UK companies (status, SIC codes, address, accounts/confirmation overdue flags, and active directors) from UK Companies House. Flat Clay-ready rows, zero proxies required.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

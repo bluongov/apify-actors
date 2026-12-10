@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SaaS Pricing Extraction Results",
+  "description": "Normalized SaaS pricing and packaging records per input domain.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Extracted Pricing Records",
+      "description": "Dataset containing one normalized row per input domain.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

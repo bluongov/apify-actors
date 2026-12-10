@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU VAT & UK Company Enrichment Results",
+  "description": "Normalized EU VIES VAT validation and UK Companies House enrichment records.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Enriched Company & VAT Records",
+      "description": "Dataset containing one normalized row per EU VAT number or UK company query.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

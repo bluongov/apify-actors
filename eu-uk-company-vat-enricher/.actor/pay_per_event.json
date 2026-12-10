@@ -1,0 +1,7 @@
+{
+  "company-enriched": {
+    "eventTitle": "Company / VAT Record Enriched",
+    "eventDescription": "Charged once per EU VAT validation or UK Companies House company enrichment.",
+    "eventPriceUsd": 0.003
+  }
+}

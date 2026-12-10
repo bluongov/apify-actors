@@ -1,0 +1,168 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "source": {
+        "type": "string"
+      },
+      "state": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "licenseNumber": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "businessName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "dbaName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "category": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "status": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "phone": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "address": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "city": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "zipCode": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "issuedDate": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "expirationDate": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "officers": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "mwbeOwned": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "registryState": {
+        "type": "string"
+      },
+      "statusCode": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Licenses Overview",
+      "transformation": {
+        "fields": [
+          "source",
+          "licenseNumber",
+          "businessName",
+          "category",
+          "status",
+          "phone",
+          "city",
+          "state",
+          "zipCode",
+          "expirationDate"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "source": {
+            "label": "Registry",
+            "format": "text"
+          },
+          "state": {
+            "label": "State",
+            "format": "text"
+          },
+          "licenseNumber": {
+            "label": "License #",
+            "format": "text"
+          },
+          "businessName": {
+            "label": "Business Name",
+            "format": "text"
+          },
+          "category": {
+            "label": "Category",
+            "format": "text"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "phone": {
+            "label": "Phone",
+            "format": "text"
+          },
+          "city": {
+            "label": "City",
+            "format": "text"
+          },
+          "zipCode": {
+            "label": "ZIP",
+            "format": "text"
+          },
+          "expirationDate": {
+            "label": "Expires",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

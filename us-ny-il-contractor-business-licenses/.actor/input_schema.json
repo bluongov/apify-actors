@@ -1,0 +1,74 @@
+{
+  "title": "NY & IL Contractor & Business Licenses Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "sources": {
+      "title": "Registries to query",
+      "type": "array",
+      "description": "Official open-data registries to query. Each returns up to 'Max results per registry' rows.",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "ny_contractors",
+          "ny_elevator",
+          "ny_mold",
+          "nyc_businesses",
+          "chicago_licenses"
+        ],
+        "enumTitles": [
+          "New York State - Public Work Contractor Registry (NYS DOL, with phones)",
+          "New York State - Elevator Contractor Licenses (NYS DOL)",
+          "New York State - Mold Assessment & Remediation Licenses (NYS DOL)",
+          "New York City - Licensed Businesses (DCWP, with phones)",
+          "Chicago, IL - Current Active Business Licenses"
+        ]
+      },
+      "default": [
+        "ny_contractors",
+        "nyc_businesses",
+        "chicago_licenses"
+      ]
+    },
+    "searchQuery": {
+      "title": "Search Keyword (Business Name, Trade, Category)",
+      "type": "string",
+      "description": "Optional full-text filter across all fields, e.g. 'Plumbing', 'Electrical', 'Roofing', 'Home Improvement' or a business name.",
+      "editor": "textfield"
+    },
+    "city": {
+      "title": "City Filter",
+      "type": "string",
+      "description": "Optional city filter (e.g. 'NEW YORK', 'BROOKLYN', 'CHICAGO', 'BUFFALO').",
+      "editor": "textfield"
+    },
+    "zipCode": {
+      "title": "ZIP Code Filter",
+      "type": "string",
+      "description": "Optional 5-digit ZIP code filter (e.g. '10001', '60607').",
+      "editor": "textfield"
+    },
+    "onlyActive": {
+      "title": "Only Active Licenses",
+      "type": "boolean",
+      "description": "Only return licenses with an active status. Chicago results are always current active licenses (expiration date today or later).",
+      "default": true
+    },
+    "maxResultsPerSource": {
+      "title": "Max Results Per Registry",
+      "type": "integer",
+      "description": "Maximum records to return per selected registry.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 5000
+    },
+    "appToken": {
+      "title": "Socrata app token (optional)",
+      "type": "string",
+      "description": "Optional free Socrata app token (dev.socrata.com) for heavy or frequent runs. Not needed for normal use.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  }
+}

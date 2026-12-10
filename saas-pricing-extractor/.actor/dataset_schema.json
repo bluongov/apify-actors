@@ -1,0 +1,180 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "input": {
+        "type": "string"
+      },
+      "domain": {
+        "type": "string"
+      },
+      "pricingUrl": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "discoveryMethod": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "httpStatus": {
+        "type": [
+          "integer",
+          "null"
+        ]
+      },
+      "pageTitle": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "currenciesDetected": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "detectedTierNames": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "tiers": {
+        "type": "array"
+      },
+      "tierSummary": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "lowestPrice": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "highestPrice": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "priceExtractionSource": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "hasFreeTier": {
+        "type": "boolean"
+      },
+      "hasFreeTrial": {
+        "type": "boolean"
+      },
+      "hasEnterpriseTier": {
+        "type": "boolean"
+      },
+      "hasAnnualDiscount": {
+        "type": "boolean"
+      },
+      "billingModels": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "billingModelsJoined": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "pricesFound": {
+        "type": "array"
+      },
+      "evidenceSnippet": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "error": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Pricing Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "pricingUrl",
+          "tierSummary",
+          "lowestPrice",
+          "highestPrice",
+          "hasFreeTier",
+          "hasFreeTrial",
+          "hasEnterpriseTier",
+          "billingModelsJoined",
+          "error"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "pricingUrl": {
+            "label": "Pricing URL",
+            "format": "link"
+          },
+          "tierSummary": {
+            "label": "Tiers",
+            "format": "text"
+          },
+          "lowestPrice": {
+            "label": "Min Price",
+            "format": "number"
+          },
+          "highestPrice": {
+            "label": "Max Price",
+            "format": "number"
+          },
+          "hasFreeTier": {
+            "label": "Free Tier",
+            "format": "boolean"
+          },
+          "hasFreeTrial": {
+            "label": "Free Trial",
+            "format": "boolean"
+          },
+          "hasEnterpriseTier": {
+            "label": "Enterprise",
+            "format": "boolean"
+          },
+          "billingModelsJoined": {
+            "label": "Billing Model",
+            "format": "text"
+          },
+          "error": {
+            "label": "Error",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

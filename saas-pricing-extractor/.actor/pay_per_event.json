@@ -1,0 +1,7 @@
+{
+  "domain-priced": {
+    "eventTitle": "Domain Pricing Extracted",
+    "eventDescription": "Charged once per domain whose pricing page was successfully located and parsed.",
+    "eventPriceUsd": 0.005
+  }
+}

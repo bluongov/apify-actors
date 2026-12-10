@@ -1,0 +1,50 @@
+{
+  "title": "EU VAT (VIES) & UK Companies House Enricher Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "euVatNumbers": {
+      "title": "EU VAT numbers",
+      "type": "array",
+      "description": "EU VAT numbers with the 2-letter country prefix, e.g. ESA28015865, DE123456789, FR40303265045. Greek GR prefix is converted to EL automatically. GB numbers are not in VIES (use XI for Northern Ireland).",
+      "editor": "stringList",
+      "prefill": ["EL094014201"]
+    },
+    "ukCompanyQueries": {
+      "title": "UK company numbers or exact names",
+      "type": "array",
+      "description": "8-character UK company numbers (best, e.g. 09446231, SC123456) or exact registered names (e.g. Monzo Bank Limited). Names without a confident exact match are returned with candidates and are not charged.",
+      "editor": "stringList",
+      "prefill": ["09446231"]
+    },
+    "includeOfficers": {
+      "title": "Include active UK officers / directors",
+      "type": "boolean",
+      "description": "Fetch active directors and secretaries for each UK company.",
+      "default": true
+    },
+    "maxOfficersPerCompany": {
+      "title": "Max active officers per company",
+      "type": "integer",
+      "description": "Maximum number of active officers included per company.",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "companiesHouseApiKey": {
+      "title": "UK Companies House API key (optional)",
+      "type": "string",
+      "description": "Optional free Companies House REST API key (developer.company-information.service.gov.uk). Recommended for more than ~200 UK companies per run: faster and rate-limit friendly. Leave blank to use public pages.",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "concurrency": {
+      "title": "Concurrency",
+      "type": "integer",
+      "description": "Maximum parallel lookups. Without an API key, UK lookups are capped at 3 to respect GOV.UK.",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 10
+    }
+  }
+}
